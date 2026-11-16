@@ -1,4 +1,4 @@
-# Monster Hunter Wilds — Artian / Gogma FutureSight (v29)
+# Monster Hunter Wilds — Artian / Gogma FutureSight
 
 **개인용 · 비공식 팬 도구 · Private 저장소**  
 **Personal use · Unofficial fan-made tool · Private repository**
@@ -31,15 +31,15 @@ MHW-Wilds-FutureSight/
     └── observations.json
 ```
 
-한국어: HTML 파일명은 예시입니다. 실제 v29 완성 HTML 파일명은 달라도 되지만, **완성된 실행용 HTML**이 ZIP에 반드시 포함되어야 합니다. `observations.json`은 실제 개인 기록이 아닌 **가상 테스트 데이터**입니다.
+한국어: HTML 파일명은 예시입니다. 실제 완성 HTML 파일명은 달라도 되지만, **완성된 실행용 HTML**이 ZIP에 반드시 포함되어야 합니다. `observations.json`은 실제 개인 기록이 아닌 **가상 테스트 데이터**입니다.
 
-English: The HTML filename is illustrative; the completed v29 HTML may use a different filename. The ZIP **must include the runnable, completed HTML**. The included `observations.json` is **synthetic test data**, not a real player's records.
+English: The HTML filename is illustrative; the completed HTML may use a different filename. The ZIP **must include the runnable, completed HTML**. The included `observations.json` is **synthetic test data**, not a real player's records.
 
 ## 파일 무결성 검증 / File integrity verification (SHA-256)
 
-한국어: 아래 체크섬은 **v29 배포본의 특정 파일 내용**에 대한 SHA-256 값입니다. 압축 해제한 HTML과 다운로드한 ZIP이 아래 값과 일치하는지 확인하세요. 일치하지 않으면 파일 변경 또는 손상 가능성이 있으므로 실행하지 말고 원본을 다시 확인하세요.
+한국어: 아래 체크섬은 **현재 배포본의 특정 파일 내용**에 대한 SHA-256 값입니다. 압축 해제한 HTML과 다운로드한 ZIP이 아래 값과 일치하는지 확인하세요. 일치하지 않으면 파일 변경 또는 손상 가능성이 있으므로 실행하지 말고 원본을 다시 확인하세요.
 
-English: These SHA-256 checksums identify the **exact file contents** of this v29 release. Compare them with the extracted HTML and downloaded ZIP. If a hash does not match, the file may have changed or become corrupted; do not run it until the source is checked.
+English: These SHA-256 checksums identify the **exact file contents** of this release. Compare them with the extracted HTML and downloaded ZIP. If a hash does not match, the file may have changed or become corrupted; do not run it until the source is checked.
 
 | 파일 / File | SHA-256 |
 |---|---|
@@ -81,8 +81,8 @@ English: Download `MHW-Wilds-FutureSight.zip` and extract all files.
 
 **2. HTML 실행 / Open the HTML tool**
 
-한국어: 압축을 푼 폴더에서 v29 HTML을 **Chrome 또는 Edge**로 엽니다.  
-English: Open the v29 HTML file from the extracted folder in **Chrome or Edge**.
+한국어: 압축을 푼 폴더에서 HTML을 **Chrome 또는 Edge**로 엽니다.  
+English: Open the HTML file from the extracted folder in **Chrome or Edge**.
 
 **3. 샘플 관측 기록 불러오기 / Import sample observations**
 
@@ -128,10 +128,12 @@ English: The provided `observations.json` **contains no real player's observatio
 
 **검증 상태 / Validation status**
 
-- 한국어: 가상 데이터 생성에 사용한 RNG 계산식으로 관측 결과를 재현하고 카운터 일치를 확인했습니다.
-- English: The observation sequences were reproduced with the RNG calculation logic used to generate the synthetic data, and the target counters were checked for consistency.
-- 한국어: **v29 완성 HTML에서 실제 브라우저 역산이 성공하는지는 별도 확인이 필요합니다.** 데이터 일치는 실제 게임 결과나 전체 검색 범위에서의 유일성을 보장하지 않습니다.
-- English: **Successful reverse searching in the completed v29 HTML still requires a separate browser test.** Matching synthetic data does not guarantee in-game accuracy or uniqueness across the full search space.
+- 한국어: **가상 샘플 검증** — 테스트용 RNG 계산식으로 관측값을 순방향 재현하고 지정한 Base Seed와 카운터의 일치를 확인했습니다.
+- English: **Synthetic sample validation** — The observation sequences were reproduced using the RNG calculation logic, and their consistency with the specified base seed and counters was checked.
+- 한국어: **실제 캐릭터 테스트 진행 중** — 현재 세 번째 캐릭터를 대상으로 테스트하고 있으며, 지금까지 보고된 문제는 없습니다. 이후에도 여러 캐릭터로 검증을 이어갈 예정입니다.
+- English: **Real-character testing in progress** — Testing is currently underway with a third character, with no issues reported so far. Additional characters will be tested.
+- 한국어: **검증 범위** — 실제 캐릭터를 통한 역산 및 사용 검증은 진행 중이며, 현재까지 테스트한 캐릭터와 조건에서 문제가 보고되지 않았습니다. 모든 시드·카운터 조합이나 향후 게임 업데이트까지 정확성을 보증하는 것은 아닙니다.
+- English: **Validation scope** — Reverse-search and usage testing with real characters is ongoing, with no issues reported under the conditions tested so far. This does not guarantee accuracy for every seed/counter combination or after future game updates.
 
 ## 주의사항 / Important notes
 
@@ -184,7 +186,7 @@ English: This repository currently **does not declare an MIT, Apache 2.0, or oth
 
 ---
 
-**버전 / Version:** v29  
+**버전 / Version:** v30  
 **상태 / Status:** 개인용 Private 보관 / Private personal archive  
 **게임 / Game:** Monster Hunter Wilds  
 **프로젝트 / Project:** MHW-Wilds-FutureSight
