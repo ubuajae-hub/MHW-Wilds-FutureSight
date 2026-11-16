@@ -35,6 +35,31 @@ MHW-Wilds-FutureSight/
 
 English: The HTML filename is illustrative; the completed v29 HTML may use a different filename. The ZIP **must include the runnable, completed HTML**. The included `observations.json` is **synthetic test data**, not a real player's records.
 
+## 파일 무결성 검증 / File integrity verification (SHA-256)
+
+한국어: 아래 체크섬은 **v29 배포본의 특정 파일 내용**에 대한 SHA-256 값입니다. 압축 해제한 HTML과 다운로드한 ZIP이 아래 값과 일치하는지 확인하세요. 일치하지 않으면 파일 변경 또는 손상 가능성이 있으므로 실행하지 말고 원본을 다시 확인하세요.
+
+English: These SHA-256 checksums identify the **exact file contents** of this v29 release. Compare them with the extracted HTML and downloaded ZIP. If a hash does not match, the file may have changed or become corrupted; do not run it until the source is checked.
+
+| 파일 / File | SHA-256 |
+|---|---|
+| `MHW-Wilds-FutureSight.html` | `A767936DEF9A192FD1A85E9493BFCA2940E67DA00DD13BFD86DDB7850E225897` |
+| `MHW-Wilds-FutureSight.zip` | `6198B14F924C8287076C2D7F8C06A17113FB761B4A2DE71356682DA7A4149C5F` |
+
+한국어: HTML 해시는 업로드된 파일과 대조했으며, ZIP 해시는 배포자가 Windows PowerShell에서 계산해 제공한 값입니다. **ZIP 파일 자체는 여기서 별도로 재검증하지 않았습니다.** HTML이나 ZIP을 수정·재압축하면 해당 파일의 해시를 새로 계산하고 README도 업데이트해야 합니다.
+
+English: The HTML hash was independently compared with the uploaded file. The ZIP hash was supplied by the distributor from a local Windows PowerShell calculation; **the ZIP archive has not been independently rechecked here**. After modifying or repackaging either file, recalculate its hash and update this README.
+
+**Windows PowerShell에서 확인 / Verify in Windows PowerShell:**
+
+```powershell
+Get-FileHash .\MHW-Wilds-FutureSight.html -Algorithm SHA256
+Get-FileHash .\MHW-Wilds-FutureSight.zip  -Algorithm SHA256
+```
+
+> **주의 / Note:** SHA-256 일치는 해당 파일이 기록된 체크섬과 같다는 뜻이지, 코드가 안전하다거나 게임 내 예측이 정확하다는 보증은 아닙니다.  
+> A matching SHA-256 hash confirms file integrity against the published checksum; it does not guarantee that the software is safe or that its predictions are correct.
+
 ## 주요 기능 / Key features
 
 | 한국어 | English |
@@ -120,6 +145,27 @@ English: The provided `observations.json` **contains no real player's observatio
   English — Keep a copy of the previous ZIP before replacing it with a new version.
 - **호환성 / Compatibility:** 한국어 — 게임 업데이트나 도구 변경으로 계산 결과가 달라질 수 있습니다.  
   English — Game updates or changes to the tool may affect compatibility and results.
+
+## 이용자 책임 및 면책 / User responsibility and disclaimer of liability
+
+**한국어**
+
+본 도구 및 샘플 데이터는 개인적인 연구·참고 목적으로 **현재 상태 그대로(AS IS)** 제공됩니다. 개발자·관리자·기여자는 계산 결과의 정확성, 완전성, 안전성, 특정 목적에 대한 적합성, 게임 업데이트 이후의 호환성 또는 중단 없는 작동을 **보증하지 않습니다**.
+
+**도구를 다운로드·설치·실행·수정하거나 예측 결과를 게임에 적용할지는 이용자가 스스로 판단하며, 그 사용에 따른 위험과 책임은 이용자 본인에게 있습니다.** 이용자는 사용 전에 세이브 파일과 중요한 데이터를 별도로 백업하고, 중요한 재료나 자원을 소비하기 전에 게임 내에서 결과를 독립적으로 확인해야 합니다.
+
+**관련 법률이 허용하는 최대 범위에서**, 개발자·관리자·기여자는 본 도구의 사용, 오용 또는 사용 불능으로 발생하는 게임 데이터·세이브 손실, 아이템·재료 손실, 계정 제재, 데이터 손상, 소프트웨어·시스템 문제, 시간·금전적 손해 및 기타 직접적·간접적·부수적·특별·결과적 손해에 대하여 책임을 지지 않습니다. **다만 법률상 배제하거나 제한할 수 없는 책임은 제외합니다.** 이 문구가 게임 서비스 이용약관이나 제3자의 권리를 면제하는 것은 아닙니다.
+
+**English**
+
+This tool and its sample data are provided **"AS IS"**, for personal research and reference purposes only, **without warranties** of accuracy, completeness, safety, fitness for a particular purpose, compatibility with future game updates, or uninterrupted operation.
+
+**Each user independently decides whether to download, install, run, modify, or rely on this tool and assumes the risks and responsibilities arising from their own use.** Users should maintain separate backups of saves and important data and independently verify any prediction in-game before spending valuable resources.
+
+**To the maximum extent permitted by applicable law**, the developer, maintainer, and contributors disclaim liability for any loss of game data or saves, in-game items or materials, account sanctions, data corruption, software or system issues, loss of time or money, or other direct, indirect, incidental, special, or consequential damages arising out of the use, misuse, or inability to use this tool. **Nothing in this disclaimer excludes or limits liability that cannot legally be excluded or limited.** It does not waive game service terms or any third party's rights.
+
+한국어: 이 도구는 Capcom 또는 게임 제작사·운영사의 공식 제품이 아니며, 승인이나 제휴를 의미하지 않습니다.  
+English: This is an unofficial fan-made tool and is not endorsed by, affiliated with, or approved by Capcom or the game's developer/publisher.
 
 ## 출처 및 라이선스 / Credits and licensing
 
