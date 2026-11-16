@@ -19,14 +19,14 @@ English: The GitHub repository is intended to contain **only these two files**.
 ```text
 MHW-Wilds-FutureSight/
 ├── README.md
-└── MHW-Wilds-FutureSight-v29.zip
+└── MHW-Wilds-FutureSight.zip
 ```
 
 ZIP 압축 파일의 권장 구조 / Recommended ZIP layout:
 
 ```text
-MHW-Wilds-FutureSight-v29/
-├── 아티어_거극_통합미래시_v29.html
+MHW-Wilds-FutureSight/
+├── MHW-Wilds-FutureSight.html
 └── mhw-data/
     └── observations.json
 ```
@@ -51,8 +51,8 @@ English: The HTML filename is illustrative; the completed v29 HTML may use a dif
 
 **1. ZIP 다운로드 및 압축 해제 / Download and extract**
 
-한국어: `MHW-Wilds-FutureSight-v29.zip`을 다운로드한 다음 전체 압축을 풉니다.  
-English: Download `MHW-Wilds-FutureSight-v29.zip` and extract all files.
+한국어: `MHW-Wilds-FutureSight.zip`을 다운로드한 다음 전체 압축을 풉니다.  
+English: Download `MHW-Wilds-FutureSight.zip` and extract all files.
 
 **2. HTML 실행 / Open the HTML tool**
 
