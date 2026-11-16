@@ -1,15 +1,15 @@
-# Monster Hunter Wilds — Artian / Gogma FutureSight (v29)
+# Monster Hunter Wilds — Artian / Gogma FutureSight
 
-**개인용 · 비공식 팬 도구 · Private 저장소**  
-**Personal use · Unofficial fan-made tool · Private repository**
+**무료 · 비상업적 · 비공식 팬 도구 · GitHub 공개 준비 중**  
+**Free · Non-commercial · Unofficial fan-made tool · Preparing for GitHub release**
 
 몬스터 헌터 와일즈의 **일반 아티어**와 **거극 아티어** 관측 기록을 관리하고, Base Seed 및 카운터를 역산하여 앞으로의 제작·복원·스킬 결과를 살펴보는 **로컬 HTML 도구**입니다.
 
 A **local HTML tool** for Monster Hunter Wilds that records **standard Artian** and **Gogma Artian** observations, recovers an RNG base seed and counters, and explores future crafting, reinforcement, and skill outcomes.
 
 > **사용 범위 / Intended use**  
-> 한국어: 개인 연구와 백업을 위한 프로젝트입니다. 공식 게임 도구가 아니며, 게임 파일이나 세이브를 자동으로 수정하지 않습니다.  
-> English: This project is for personal research and backup. It is not an official game tool and does not automatically modify game files or saves.
+> 한국어: 몬스터 헌터 와일즈 커뮤니티를 위한 무료·비상업적 도구입니다. 개인 연구와 예측 결과 확인을 목적으로 하며, 공식 게임 도구가 아닙니다. 게임 파일이나 세이브를 자동으로 수정하지 않습니다.  
+> English: This free, non-commercial tool is intended for the Monster Hunter Wilds community, for personal research and exploring predictions. It is not an official game tool and does not automatically modify game files or saves.
 
 ## 파일 구성 / Repository contents
 
@@ -31,15 +31,15 @@ MHW-Wilds-FutureSight/
     └── observations.json
 ```
 
-한국어: HTML 파일명은 예시입니다. 실제 v29 완성 HTML 파일명은 달라도 되지만, **완성된 실행용 HTML**이 ZIP에 반드시 포함되어야 합니다. `observations.json`은 실제 개인 기록이 아닌 **가상 테스트 데이터**입니다.
+한국어: HTML 파일명은 예시입니다. 실제 완성 HTML 파일명은 달라도 되지만, **완성된 실행용 HTML**이 ZIP에 반드시 포함되어야 합니다. `observations.json`은 실제 개인 기록이 아닌 **가상 테스트 데이터**입니다.
 
-English: The HTML filename is illustrative; the completed v29 HTML may use a different filename. The ZIP **must include the runnable, completed HTML**. The included `observations.json` is **synthetic test data**, not a real player's records.
+English: The HTML filename is illustrative; the completed HTML may use a different filename. The ZIP **must include the runnable, completed HTML**. The included `observations.json` is **synthetic test data**, not a real player's records.
 
 ## 파일 무결성 검증 / File integrity verification (SHA-256)
 
-한국어: 아래 체크섬은 **v29 배포본의 특정 파일 내용**에 대한 SHA-256 값입니다. 압축 해제한 HTML과 다운로드한 ZIP이 아래 값과 일치하는지 확인하세요. 일치하지 않으면 파일 변경 또는 손상 가능성이 있으므로 실행하지 말고 원본을 다시 확인하세요.
+한국어: 아래 체크섬은 **배포 파일의 특정 내용**에 대한 SHA-256 값입니다. 압축 해제한 HTML과 다운로드한 ZIP이 아래 값과 일치하는지 확인하세요. 일치하지 않으면 파일 변경 또는 손상 가능성이 있으므로 실행하지 말고 원본을 다시 확인하세요.
 
-English: These SHA-256 checksums identify the **exact file contents** of this v29 release. Compare them with the extracted HTML and downloaded ZIP. If a hash does not match, the file may have changed or become corrupted; do not run it until the source is checked.
+English: These SHA-256 checksums identify the **exact file contents** of this release. Compare them with the extracted HTML and downloaded ZIP. If a hash does not match, the file may have changed or become corrupted; do not run it until the source is checked.
 
 | 파일 / File | SHA-256 |
 |---|---|
@@ -81,8 +81,8 @@ English: Download `MHW-Wilds-FutureSight.zip` and extract all files.
 
 **2. HTML 실행 / Open the HTML tool**
 
-한국어: 압축을 푼 폴더에서 v29 HTML을 **Chrome 또는 Edge**로 엽니다.  
-English: Open the v29 HTML file from the extracted folder in **Chrome or Edge**.
+한국어: 압축을 푼 폴더에서 HTML 파일을 **Chrome 또는 Edge**로 엽니다.  
+English: Open the HTML file from the extracted folder in **Chrome or Edge**.
 
 **3. 샘플 관측 기록 불러오기 / Import sample observations**
 
@@ -130,8 +130,8 @@ English: The provided `observations.json` **contains no real player's observatio
 
 - 한국어: 가상 데이터 생성에 사용한 RNG 계산식으로 관측 결과를 재현하고 카운터 일치를 확인했습니다.
 - English: The observation sequences were reproduced with the RNG calculation logic used to generate the synthetic data, and the target counters were checked for consistency.
-- 한국어: **v29 완성 HTML에서 실제 브라우저 역산이 성공하는지는 별도 확인이 필요합니다.** 데이터 일치는 실제 게임 결과나 전체 검색 범위에서의 유일성을 보장하지 않습니다.
-- English: **Successful reverse searching in the completed v29 HTML still requires a separate browser test.** Matching synthetic data does not guarantee in-game accuracy or uniqueness across the full search space.
+- 한국어: **완성 HTML에서 실제 브라우저 역산이 성공하는지는 별도 확인이 필요합니다.** 데이터 일치는 실제 게임 결과나 전체 검색 범위에서의 유일성을 보장하지 않습니다.
+- English: **Successful reverse searching in the completed HTML still requires a separate browser test.** Matching synthetic data does not guarantee in-game accuracy or uniqueness across the full search space.
 
 ## 주의사항 / Important notes
 
@@ -169,22 +169,46 @@ English: This is an unofficial fan-made tool and is not endorsed by, affiliated 
 
 ## 출처 및 라이선스 / Credits and licensing
 
-한국어: 이 프로젝트는 다음 공개 도구의 연구와 구현을 참고한 **개인용 파생 작업**입니다. 원저작자의 기여와 권리는 존중되어야 합니다.
+**한국어**
 
-English: This is a **personal derivative project** informed by the research and implementations in the following public tools. Their creators' contributions and rights remain with them.
+이 프로젝트는 몬스터 헌터 와일즈 커뮤니티를 위한 **무료·비상업적 파생 프로젝트**입니다. 아래 공개 도구의 연구와 구현을 참고하여 PS5 시드 역산, 일반 아티어·거극 아티어 미래시, 한국어·영어 인터페이스 등을 통합하고 확장했습니다.
+
+원저작자의 기여와 권리를 존중합니다. 본 프로젝트는 아래 원본 프로젝트의 공식 후속작이 아니며, 원저작자와 공식적인 제휴 관계가 없습니다.
+
+**English**
+
+This is a **free, non-commercial derivative project** for the Monster Hunter Wilds community. It draws on research and implementations from the public tools below, bringing together and extending features such as PS5 seed recovery, standard Artian and Gogma Artian RNG forecasting, and a Korean/English interface.
+
+All original authors retain their respective rights and credit. This project is not an official successor to or affiliated with the original projects.
+
+### 원본 프로젝트 / Original projects
 
 - **Gogma Artian Roll Planner (GARP)** — WiseHorror  
   https://github.com/WiseHorror/Gogma-Artian-Roll-Planner
 - **Gogma Seed Finder** — apeshinzo78  
   https://github.com/apeshinzo78/GogmaSeedFinder
 
-한국어: 이 저장소에는 현재 **MIT나 Apache 2.0 등 별도의 라이선스를 선언하지 않습니다**. 이것이 원본 코드에 새로운 라이선스를 부여하거나 원저작자의 권리를 대신한다는 뜻은 아닙니다. Private 저장소라고 해서 저작권·라이선스 의무가 없어지는 것도 아닙니다. 외부 공개 또는 재배포 전에는 각 원본의 라이선스 조건과 필요한 허락을 확인해야 합니다.
+### Special Thanks / 특별 감사
 
-English: This repository currently **does not declare an MIT, Apache 2.0, or other project-wide license**. This does not relicense upstream code or supersede the original authors' rights. A private repository does not remove copyright or licensing obligations. Before public release or redistribution, review applicable upstream licenses and obtain any necessary permission.
+- **비스트 헌터즈 (Beast Hunters)** — 몬스터 헌터 와일즈 커뮤니티  
+  https://open.kakao.com/o/g50ORbXg
+
+### 라이선스 안내 / Licensing notice
+
+**한국어**
+
+이 저장소는 현재 **MIT, Apache 2.0 등 프로젝트 전체에 적용되는 별도의 라이선스를 선언하지 않습니다**. 이 사실이 원본 코드의 라이선스를 변경하거나 원저작자의 권리를 대신하지는 않습니다.
+
+원본에서 재사용한 코드와 자료는 각각의 원래 라이선스 및 허용 조건을 따릅니다. 해당 조건에 저작권 표시나 라이선스 고지 유지 의무가 있다면 이를 준수해야 합니다. GitHub 공개 전에 실제 재사용한 파일의 출처와 허용 조건을 확인합니다. 저장소 공개만으로 제3자에게 원본 자료의 무제한 재사용 권한이 부여되는 것은 아닙니다.
+
+**English**
+
+This repository currently **does not declare an MIT, Apache 2.0, or other project-wide license**. This does not relicense upstream code or supersede the original authors' rights.
+
+Any reused upstream code or materials remain subject to their original licenses and permissions. Copyright notices and license texts must be retained where required. Before GitHub publication, verify the applicable conditions for any upstream files actually reused. Publishing this repository does not grant unrestricted rights to reuse third-party materials.
 
 ---
 
-**버전 / Version:** v29  
-**상태 / Status:** 개인용 Private 보관 / Private personal archive  
+**상태 / Status:** GitHub 공개 준비 중 / Preparing for GitHub release  
 **게임 / Game:** Monster Hunter Wilds  
 **프로젝트 / Project:** MHW-Wilds-FutureSight
