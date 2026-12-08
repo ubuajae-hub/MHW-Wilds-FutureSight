@@ -1,6 +1,6 @@
 # Monster Hunter Wilds — Artian / Gogma FutureSight
 
-**Version: v31.0 RC3 · Release Candidate / 공개 테스트판**  
+**Version: v31.0 · 정식 배포 / Stable release**  
 **Unofficial fan-made local tool · 한국어 / English**
 
 몬스터 헌터 와일즈의 **일반 아티어·거극 아티어** 관측 결과로 Base Seed와 제작·복원·스킬 카운터를 역산하고, 앞으로의 결과를 조회·관리하는 로컬 HTML 도구입니다. 별도 로그인이나 서버 전송 없이 브라우저에서 실행합니다. 게임 세이브를 직접 수정하지 않습니다.
@@ -53,16 +53,16 @@ Import the sample into a fresh profile. Its confirmed seed/counters are intentio
 | Gogma Skill counter | `1051` |
 | Observations | Artian 10 × 5; Reset 10 × 5; Skill 10 × 2 |
 
-테스트용 관측값은 이번 RC3의 기존 RNG 함수를 사용해 생성했습니다. 실제 게임 결과와의 일치를 보장하는 자료는 아닙니다.
+테스트용 관측값은 이번 v31.0의 기존 RNG 함수를 사용해 생성했습니다. 실제 게임 결과와의 일치를 보장하는 자료는 아닙니다.
 
-The fixture was generated from the unchanged RC3 RNG functions and is not an in-game accuracy guarantee.
+The fixture was generated from the unchanged v31.0 RNG functions and is not an in-game accuracy guarantee.
 
 ## SHA-256 / Integrity verification
 
 | File | SHA-256 |
 |---|---|
-| `MHW-Wilds-FutureSight.html` (inside ZIP) | `5d5edc9da24305599a8581e63a5eb615a421e029040c3875822cd7925af495b6` |
-| `MHW-Wilds-FutureSight.zip` | `4435a3cdbcd36ea64f962208eab99b442b066e8aaabadaa5a3e91e8785db1c26` |
+| `MHW-Wilds-FutureSight.html` (inside ZIP) | `c94d9b7728c62a015f9782bc425c0ef7ed2cccee874c6250c9d6c0fc3cc21ad7` |
+| `MHW-Wilds-FutureSight.zip` | `dcce18c07067bfb939ad7d0ac603e3a463f86ddc1f0b2ea5dde981aafb202ec4` |
 
 Windows PowerShell:
 
@@ -75,7 +75,7 @@ Get-FileHash .\MHW-Wilds-FutureSight.html -Algorithm SHA256
 
 Hashes will change if you edit or repackage the files. Integrity checking does not guarantee safety or in-game correctness.
 
-## v31.0 RC3 변경 사항 / Changes
+## v31.0 변경 사항 / Changes
 
 - 복원 보너스 입력값의 불가능한 조합을 실시간 검사 / Real-time validation of impossible bonus combinations
 - 3회 연속 동일 슬롯 구성에 주의, 4회 이상에 강한 경고 / Warnings for 3 or more identical successive slot compositions
@@ -104,5 +104,5 @@ This project builds upon research and implementation from these public tools. Or
 
 Observe each upstream project's copyright, license notice and redistribution conditions.
 
-**Release:** v31.0 RC3 (pre-release)  
+**Release:** v31.0 (stable release)  
 **Date:** 2026-12-07
